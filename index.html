@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Budget App</title>
+
+    <link rel="stylesheet" href="./style.css">
+    <script defer src="./app.js"></script>
+
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Top Section -->
+        <div class="top-section">
+
+            <!-- Budget Card -->
+            <div class="card">
+                <h2>Budget</h2>
+
+                <input
+                    type="number"
+                    id="budgetInput"
+                    placeholder="Enter Total Amount"
+                >
+
+                <button id="budgetBtn">
+                    Set Budget
+                </button>
+            </div>
+
+            <!-- Expense Card -->
+            <div class="card">
+                <h2>Expenses</h2>
+
+                <input
+                    type="text"
+                    id="expenseTitle"
+                    placeholder="Enter Title of Product"
+                >
+
+                <input
+                    type="number"
+                    id="expenseAmount"
+                    placeholder="Enter Cost of Product"
+                >
+
+                <button id="expenseBtn">
+                    Check Amount
+                </button>
+            </div>
+
+        </div>
+
+        <!-- Summary -->
+        <div class="summary">
+
+            <div class="summary-box">
+                <h3>Total Budget</h3>
+                <p id="budgetValue">100</p>
+            </div>
+
+            <div class="summary-box">
+                <h3>Expenses</h3>
+                <p id="expenseValue">100</p>
+            </div>
+
+            <div class="summary-box">
+                <h3>Balance</h3>
+                <p id="balanceValue">0</p>
+            </div>
+
+        </div>
+
+        <!-- Expense List -->
+        <div class="expense-list">
+
+            <h2>Expense List</h2>
+
+            <div id="listContainer"></div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
